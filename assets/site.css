@@ -205,3 +205,5 @@ a.prow:hover h3{text-decoration:underline;text-decoration-color:var(--red);text-
 .mail p{margin:0 0 24px}
 .mail-link{font-size:clamp(1.3rem,3vw,1.75rem);font-weight:650;letter-spacing:-.01em;color:var(--head);text-decoration:none;overflow-wrap:anywhere}
 .mail-link:hover{text-decoration:underline;text-decoration-color:var(--red)}
+.hero p:not(.ax){margin-bottom:14px}
+@media (max-width:600px){.hero p.ax{margin-top:0}}
