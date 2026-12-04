@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://zenithsoftlab.com/</loc></url>
+  <url><loc>https://zenithsoftlab.com/products.html</loc></url>
   <url><loc>https://zenithsoftlab.com/usage-monitor.html</loc></url>
   <url><loc>https://zenithsoftlab.com/privacy.html</loc></url>
   <url><loc>https://zenithsoftlab.com/terms.html</loc></url>
   <url><loc>https://zenithsoftlab.com/index-en.html</loc></url>
+  <url><loc>https://zenithsoftlab.com/products-en.html</loc></url>
   <url><loc>https://zenithsoftlab.com/usage-monitor-en.html</loc></url>
   <url><loc>https://zenithsoftlab.com/privacy-en.html</loc></url>
   <url><loc>https://zenithsoftlab.com/terms-en.html</loc></url>
