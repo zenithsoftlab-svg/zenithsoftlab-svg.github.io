@@ -68,7 +68,7 @@ img{max-width:100%;display:block}
   min-height:min(620px,calc(100svh - 69px));padding-top:56px;padding-bottom:56px}
 .hero h1{margin:0 0 40px;color:var(--head);font-size:clamp(2.1rem,4.6vw,3.6rem);line-height:1.25;letter-spacing:-.01em;font-weight:750;text-wrap:balance}
 .hero h1 .r{color:var(--red)}
-.hero p{margin:0 0 36px;color:var(--sub);font-size:clamp(1.02rem,1.5vw,1.15rem);max-width:27em}
+.hero p{margin:0 0 36px;color:var(--sub);font-size:clamp(1.02rem,1.5vw,1.15rem);max-width:32em}
 .hero .actions{display:flex;flex-wrap:wrap;gap:12px}
 .hero .art{position:relative;display:grid;grid-template-columns:100%;place-items:center;aspect-ratio:1/1}
 .hero .art{align-self:start;margin-top:-48px}
@@ -132,7 +132,7 @@ a.prow:hover h3{text-decoration:underline;text-decoration-color:var(--red);text-
 .facts dt{color:var(--sub);padding-right:32px;font-size:15px}
 .facts dd{color:var(--ink);font-weight:500}
 .facts .lead{color:var(--sub);margin:12px 0 0;max-width:28em}
-@media (max-width:820px){.facts{grid-template-columns:1fr}}
+@media (max-width:820px){.facts{grid-template-columns:1fr;row-gap:56px}}
 @media (max-width:420px){.facts dl{grid-template-columns:1fr}.facts dt{border-bottom:0;padding-bottom:0}.facts dd{padding-top:2px}}
 
 /* ---------- page head (inner pages) ---------- */
@@ -197,3 +197,11 @@ a.prow:hover h3{text-decoration:underline;text-decoration-color:var(--red);text-
 @media (max-width:720px){.foot-top{grid-template-columns:1fr 1fr}.foot-brand{grid-column:1/-1}.foot-brand img{width:190px}}
 .product h2 .sub-name{color:var(--sub);font-weight:500}
 @media (max-width:640px){.page-head .ring{display:none}}
+/* phrase-level wrapping for Korean headlines and leads */
+.nw{white-space:nowrap}
+.hero p{text-wrap:pretty}
+/* contact page */
+.facts h2{font-size:1.25rem;margin:0 0 16px}
+.mail p{margin:0 0 24px}
+.mail-link{font-size:clamp(1.3rem,3vw,1.75rem);font-weight:650;letter-spacing:-.01em;color:var(--head);text-decoration:none;overflow-wrap:anywhere}
+.mail-link:hover{text-decoration:underline;text-decoration-color:var(--red)}
